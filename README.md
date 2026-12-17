@@ -1,61 +1,40 @@
-# 👋 ¡Hola! Soy Sofía Britos
+# Hi, I'm Sofia Britos 👋
 
-### Backend Developer | Java – Spring Boot | Procesos – IA  
-Estudiante de Ingeniería en Sistemas (UTN)
+### Software Developer | Artificial Intelligence Student
 
-Soy desarrolladora orientada al **backend con Java y Spring Boot**, con un fuerte interés en la **automatización de procesos**, la **IA aplicada**, y la mejora continua.  
-Actualmente participo en el **Laboratorio de Investigación de Software de la UTN FRC**, donde trabajamos en proyectos reales integrando tecnología backend con modelos de IA open-source.
+I'm a Systems Engineering student at UTN FRC, currently studying Artificial Intelligence. I'm interested in building software solutions and exploring how AI can be applied to real-world problems.
 
----
+### About me
 
-## 🚀 Tecnologías y Herramientas
+- 💻 Software Developer with experience in web development.
+- 🤖 Interested in Machine Learning, Large Language Models and AI applications.
+- 🔬 Experience in applied AI research, working with open-source language models.
+- 📚 Exploring Data Science, Computer Vision and Natural Language Processing.
 
-### 🔧 Backend  
-- Java  
-- Spring Boot  
-- Spring WebFlux  
-- Maven  
-- APIs REST  
-- Arquitectura Hexagonal  
-- Patrones de Diseño (Command, Factory, etc.)
+### Technologies & Tools
 
-### 🤖 IA / Machine Learning  
-- Python  
-- Transformers  
-- Integración de modelos open-source  
-- Automatización de análisis de requerimientos  
-- Procesamiento de texto
+**Languages:** Python · Java · JavaScript · TypeScript · SQL
 
-### 🗄️ Bases de Datos  
-- MySQL
-- SqlServer 
-- PostgreSQL
+**Backend & Development:** Spring Boot · Node.js · Angular · REST APIs
 
-### 🛠 Herramientas  
-- Git / GitHub  
-- Docker  
-- Postman  
-- Swagger  
-- Jira / Metodologías Ágiles
+**AI & Data:** Scikit-learn · Pandas · NumPy · PyTorch · OpenCV · Hugging Face · Transformers
 
-## 🎯 Sobre mí
-Me apasiona desarrollar soluciones que combinen **tecnología, IA y procesos**. Disfruto trabajar en equipo, comunicar ideas y participar en el diseño técnico y funcional de los proyectos.
+**Tools:** Git · GitHub · Docker · Google Colab · Postman
 
-Actualmente estoy buscando oportunidades para crecer como:
-- Backend Developer Jr  
-- Pasante IT  
-- Analista Jr  
-- Roles relacionados con IA aplicada o automatización de procesos
+### Areas of Interest
 
----
+- Machine Learning & Data Science
+- Large Language Models (LLMs)
+- Natural Language Processing
+- Computer Vision
+- AI-powered Software Development
 
-## 📬 Contacto
-**LinkedIn:** [Mi Perfil](https://www.linkedin.com/in/sofia-britos-3201831b1/) 
-**Email:** sofiibritos01@gmail.com
+### Connect with me
 
----
+- LinkedIn: [Sofia Britos](http://www.linkedin.com/in/sofia-britos-3201831b1)
+- Email: sofiibritos01@gmail.com
 
-✨ *Gracias por visitar mi perfil. ¡Seguimos creciendo!*  
+
 <!--
 **Sofii01/Sofii01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
